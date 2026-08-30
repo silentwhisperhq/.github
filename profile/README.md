@@ -4,7 +4,8 @@
 
 <p align="center">
   <a href="https://github.com/silentwhisperhq/SilentWhisper/releases/latest"><b>Download</b></a> ·
-  <a href="https://github.com/silentwhisperhq/SilentWhisper">Read me</a>
+  <a href="https://silentwhisperhq.github.io/SilentWhisper/">Website</a> ·
+  <a href="https://silentwhisperhq.github.io/SilentWhisper/docs.html">Docs</a>
 </p>
 
 ```sh
@@ -22,5 +23,7 @@ touched to fetch a model the first time you pick it.
 |---|---|
 | [**SilentWhisper**](https://github.com/silentwhisperhq/SilentWhisper) | the app |
 | [**homebrew-tap**](https://github.com/silentwhisperhq/homebrew-tap) | `brew install --cask silentwhisperhq/tap/silentwhisper` |
+
+The site is served from [`docs/`](https://github.com/silentwhisperhq/SilentWhisper/tree/main/docs) in the app repo.
 
 MIT licensed.
